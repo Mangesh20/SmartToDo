@@ -1,0 +1,90 @@
+text,label
+"Doctor appointment at 3 PM",health
+"Buy vitamins from pharmacy",health
+"Go for a 5k run",health
+"Morning meditation session",health
+"Drink 8 glasses of water",health
+"Annual physical checkup",health
+"Pick up prescription",health
+"Attend yoga class",health
+"Schedule dentist appointment",health
+"Meal prep healthy lunches",health
+"Eye doctor checkup",health
+"Take blood pressure medication",health
+"30 minute cardio workout",health
+"Finish quarterly financial report",office
+"Meeting with the marketing team",office
+"Reply to urgent client emails",office
+"Prepare presentation for Friday",office
+"One on one with manager",office
+"Review pull requests",office
+"Submit expense reports",office
+"Update project roadmap",office
+"Weekly sync on Zoom",office
+"Interview candidate for engineering role",office
+"Draft the new software architecture",office
+"Finalize Q3 OKRs",office
+"Send follow-up to leads",office
+"Pay the electricity bill",finance
+"Transfer money to savings",finance
+"Review monthly budget",finance
+"File tax return",finance
+"Pay off credit card balance",finance
+"Research investment options",finance
+"Cancel unused subscriptions",finance
+"Deposit check at the bank",finance
+"Discuss mortgage rates",finance
+"Pay rent for next month",finance
+"Rebalance stock portfolio",finance
+"Review 401k contribution",finance
+"Check credit score",finance
+"Pick up kids from school",family
+"Call mom for her birthday",family
+"Plan anniversary dinner",family
+"Attend daughter's soccer game",family
+"Help son with math homework",family
+"Buy gift for nephew",family
+"Family dinner at Italian restaurant",family
+"Visit parents this weekend",family
+"Book tickets for family vacation",family
+"Take dog to the vet",family
+"Babysit nieces",family
+"Organize family photo album",family
+"Read 30 pages of clean code book",personal_development
+"Complete Python course module",personal_development
+"Practice speaking Spanish",personal_development
+"Work on side project MVP",personal_development
+"Watch tutorial on machine learning",personal_development
+"Write a blog post",personal_development
+"Learn how to play the guitar",personal_development
+"Listen to leadership podcast",personal_development
+"Journal for 15 minutes",personal_development
+"Set goals for next year",personal_development
+"Attend local tech meetup",personal_development
+"Research UI/UX design trends",personal_development
+"Practice typing speed",personal_development
+"Do the laundry",household
+"Vacuum the living room",household
+"Clean the kitchen counters",household
+"Fix the leaking sink",household
+"Buy groceries for the week",household
+"Mow the lawn",household
+"Take out the trash",household
+"Wash the dishes",household
+"Change the air filter",household
+"Organize the garage",household
+"Dust the bookshelves",household
+"Buy new lightbulbs",household
+"Schedule plumber for bathroom",household
+"Pack for the trip",other
+"Renew driver's license",other
+"Vote in the local election",other
+"Pick up dry cleaning",other
+"Return Amazon package",other
+"Buy concert tickets",other
+"Wash the car",other
+"Update password for email",other
+"Check mail",other
+"Backup computer files",other
+"Buy a new phone case",other
+"Clear out inbox",other
